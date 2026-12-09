@@ -25,7 +25,7 @@ Para executar o projeto localmente, siga os passos abaixo:
 
 1.  **Clone o repositório:**
     ```bash
-    git clone <URL_DO_REPOSITORIO>
+    git clone https://github.com/EvertonSantosBR/GreenChain.git
     cd GreenChain
     ```
 2.  **Instale as dependências:**
